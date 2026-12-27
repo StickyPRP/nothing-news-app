@@ -74,13 +74,13 @@ Add this repository in [Obtainium](https://github.com/ImranR98/Obtainium) to ins
 
 ## Security scans
 
-The current release APK (version **0.5.1**, package `de.nothingnews.app`) has been scanned:
+The current release APK (version **0.6.0**, package `de.nothingnews.app`) has been scanned:
 
 - **VirusTotal:** 0/67 detections — https://www.virustotal.com/gui/file/382c733ea5e0218a3ad7d324bd756a281085c5e05bfee1bb5b388f05ac491e09
 - **Koodous:** undetected — https://koodous.com/apks/382c733ea5e0218a3ad7d324bd756a281085c5e05bfee1bb5b388f05ac491e09
 - **SHA-256:** `382c733ea5e0218a3ad7d324bd756a281085c5e05bfee1bb5b388f05ac491e09`
 - **Package:** `de.nothingnews.app`
-- **Version:** 0.5.1
+- **Version:** 0.6.0
 
 ## Website
 
