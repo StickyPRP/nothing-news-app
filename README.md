@@ -8,6 +8,8 @@ Built in the new Nothing News design language: a monochrome, dot-matrix-inspired
 
 ## Features
 
+
+
 ### Home
 
 - **Home screen with widgets** — clock, breaking news, stories and new products at a glance
@@ -74,13 +76,13 @@ Add this repository in [Obtainium](https://github.com/ImranR98/Obtainium) to ins
 
 ## Security scans
 
-The current release APK (version **0.6.0**, package `de.nothingnews.app`) has been scanned:
+The current release APK (version **0.7.0**, package `de.nothingnews.app`) has been scanned:
 
-- **VirusTotal:** 0/68 detections — https://www.virustotal.com/gui/file/b6d6d3afdcfb13f8fc9b7dae2b9f35fcca2014e5e2e863c244394ae620bf0105
-- **Koodous:** undetected — https://koodous.com/apks/b6d6d3afdcfb13f8fc9b7dae2b9f35fcca2014e5e2e863c244394ae620bf0105
-- **SHA-256:** `b6d6d3afdcfb13f8fc9b7dae2b9f35fcca2014e5e2e863c244394ae620bf0105`
+- **VirusTotal:** 0/68 detections — https://www.virustotal.com/gui/file/3439baf2c93238ba6d510f69c32f3e80815a04ff4f75f872bc88d44cd85427d8
+- **Koodous:** Undetected (Ikarus); ClamAv and KoodousAI: Not Analyzed — https://koodous.com/apks/3439baf2c93238ba6d510f69c32f3e80815a04ff4f75f872bc88d44cd85427d8
+- **SHA-256:** `3439baf2c93238ba6d510f69c32f3e80815a04ff4f75f872bc88d44cd85427d8`
 - **Package:** `de.nothingnews.app`
-- **Version:** 0.6.0
+- **Version:** 0.7.0
 
 ## Website
 
@@ -89,3 +91,7 @@ The current release APK (version **0.6.0**, package `de.nothingnews.app`) has be
 ## Disclaimer
 
 Nothing News is an independent community project and is not affiliated with Nothing.
+
+## Updates
+
+- **Self-update (new in 0.7.0)** — the app can offer and install future updates directly in the app
